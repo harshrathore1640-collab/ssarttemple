@@ -5,11 +5,12 @@ Single-page website for **SS Art Temple**, a marble temple model manufacturer ba
 **Live site:** https://harshrathore1640-collab.github.io/ssarttemple/
 
 ## Business details on the site
-- Established 2018, Makrana (Nagaur), Rajasthan
-- Phone / WhatsApp: 09035772278
-- Hours: 10:00 am – 8:30 pm, all days
-- Justdial rating: 4.6 from 33 ratings
-- Made and supplied: marble temple models / mandir, god statues and moorti, marble fountains, inlay (parchin) panels and table tops, marble basins, carved panels
+- Established 1962 (over 60 years in business), Makrana, Nagaur, Rajasthan
+- Phone / WhatsApp: +91 63757 55651 (06375755651)
+- Address: Ghati Road, near Ganesh Colony, Makrana 341505, Rajasthan
+- Hours: 9:00 am – 9:00 pm, all days
+- Justdial rating: 5.0 from 13 ratings — https://www.justdial.com/Makrana/S-S-ART-TEMPLE-Ganesh-Colony/9999P1582-1582-250723142556-M7T9_BZDET
+- Made and supplied: marble temple models / home mandir, marble statues, water fountains, wash basins, marble slabs, inlay (parchin) panels, sandstone carving
 
 ## Files
 - `index.html` — the page
@@ -22,7 +23,7 @@ Single-page website for **SS Art Temple**, a marble temple model manufacturer ba
 Hero · Collections · Mandir designs (12 designs, filterable, popup with WhatsApp enquiry) · Craft process · Marble for the whole home gallery · Reviews · About · FAQ · Contact + enquiry form · Footer
 
 ## Enquiries
-Every product popup and the enquiry form build a pre-filled WhatsApp message for **+91 90357 72278**.
+Every product popup and the enquiry form build a pre-filled WhatsApp message for **+91 63757 55651**.
 
 ## Note on content
 Photographs are placeholder imagery for the build and should be replaced with SS Art Temple's own Justdial / Instagram photos before the site goes live. Reviews are summarised themes from the Justdial listing, not verbatim quotes.
