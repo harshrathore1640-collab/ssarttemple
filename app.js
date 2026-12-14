@@ -1,6 +1,6 @@
 'use strict';
 
-const WHATSAPP = 'https://wa.me/919035772278';
+const WHATSAPP = 'https://wa.me/916375755651';
 
 /* 12 mandir designs — each photo used once across the whole site */
 const temples = [
